@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use EventTrace-XAI, please cite the software and the IBM DVS Gesture dataset."
+title: "EventTrace-XAI: Causal, time-resolved explanations for spiking neural networks"
+version: 0.1.0
+date-released: 2026-12-26
+license: MIT
+authors:
+  - name: "EventTrace-XAI contributors"
+references:
+  - type: article
+    authors:
+      - family-names: Amir
+        given-names: Arnon
+    title: "A low power, fully event-based gesture recognition system"
+    year: 2017
+    doi: 10.1109/CVPR.2017.580
