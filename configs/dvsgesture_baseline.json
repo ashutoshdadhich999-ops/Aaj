@@ -1,0 +1,20 @@
+{
+  "dataset": "IBM DVS Gesture via Tonic",
+  "bins": 12,
+  "height": 64,
+  "width": 64,
+  "num_classes": 11,
+  "model": {
+    "channels": 24,
+    "beta": 0.9,
+    "threshold": 1.0,
+    "surrogate_scale": 10.0
+  },
+  "trace": {
+    "ig_steps": 24,
+    "temporal_groups": 6,
+    "spatial_block": 8,
+    "curve_steps": 11,
+    "calibration_groups": 24
+  }
+}
